@@ -1,0 +1,10 @@
+{
+  "client1": {
+    "name": "Client One",
+    "hasMobile": true
+  },
+  "client2": {
+    "name": "Client Two",
+    "hasMobile": false
+  }
+}
